@@ -46,3 +46,34 @@ To develop practical cybersecurity skills and become a professional Cybersecurit
 - Practicing Linux terminal commands.
 - Learning file system navigation.
 - Understanding Linux fundamentals.
+
+
+
+
+## Networking Fundamentals
+
+### Important Networking Concepts
+
+| Concept | Description |
+|---|---|
+| IP Address | Identifies a device on a network |
+| MAC Address | Hardware network identifier |
+| DNS | Converts domain names into IP addresses |
+| HTTP | Protocol used for web communication |
+| HTTPS | Secure web communication |
+| TCP | Reliable data transmission |
+| UDP | Connectionless data transmission |
+| Port | Identifies a network service |
+
+### Networking Commands
+
+- `ping` - Test network connectivity
+- `ip addr` - View IP configuration
+- `ip route` - View routing table
+- `ss -tuln` - View listening ports
+- `nslookup` - Query DNS records
+
+### My Practice
+- Learning networking fundamentals.
+- Understanding IP addresses and ports.
+- Practicing network troubleshooting.
