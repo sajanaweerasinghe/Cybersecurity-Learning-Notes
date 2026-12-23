@@ -23,3 +23,26 @@ To develop practical cybersecurity skills and become a professional Cybersecurit
 
 ---
 *Learning every day. Improving every day.*
+
+
+
+
+## Linux Fundamentals
+
+### Basic Commands
+
+| Command | Description |
+|---|---|
+| `pwd` | Show current directory |
+| `ls` | List files and folders |
+| `cd` | Change directory |
+| `mkdir` | Create a directory |
+| `touch` | Create a file |
+| `cat` | Display file contents |
+| `whoami` | Show current username |
+| `ip addr` | Display network interfaces |
+
+### My Practice
+- Practicing Linux terminal commands.
+- Learning file system navigation.
+- Understanding Linux fundamentals.
